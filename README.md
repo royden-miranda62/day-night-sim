@@ -135,12 +135,8 @@ If the `vsync` column shows 1, set "Vertical sync" to Off in your GPU control pa
 ## Project layout
 
 ```
-COMP-GRAPHICS/
-|-- CMakeLists.txt        build definition (targets: daynight, plus the examples)
-|-- README.md             this file
-|-- examples/             small stand-alone test programs
-|-- build/                CMake output (not committed)
-`-- project/
+
+project/
     |-- src/              all source files of the simulation
     |   |-- main.c        GLUT setup, callbacks, frame order
     |   |-- camera.c/h    free-fly camera, orbit mode, input
@@ -154,9 +150,8 @@ COMP-GRAPHICS/
     |-- docs/
     |   `-- ARCHITECTURE.md   how each module works, with viva notes
     `-- results/          benchmark CSV files
+README.md             this file
 ```
-
-`ARCHITECTURE.md` explains each module in plain language and is the best starting point for understanding or presenting the code.
 
 ## Tuning
 
