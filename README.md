@@ -180,38 +180,24 @@ If the `vsync` column shows 1, set "Vertical sync" to Off in your GPU control pa
 ## Project Layout
 
 ```
-
 project/
-
-    |-- src/              all source files of the simulation
-
-    |   |-- main.c        GLUT setup, callbacks, frame order
-
-    |   |-- camera.c/h    free-fly camera, orbit mode, input
-
-    |   |-- daynight.c/h  clock, sky, sun/moon lights, stars
-
-    |   |-- models.c/h    procedural models, display lists, vertex arrays, LOD
-
-    |   |-- scene.c/h     village layout, drawing, shadows, glow, frustum culling
-
-    |   |-- perf.c/h      optimization toggles, FPS counter, VSync
-
-    |   |-- hud.c/h       2D text overlay
-
-    |   |-- bench.c/h     automated benchmark
-
-    |   `-- common.h      shared types and constants
-
-    |-- docs/
-
-    |   `-- ARCHITECTURE.md   how each module works, with viva notes
-
-    `-- results/          benchmark CSV files
-
-README.md             this file
-
+    |-- src/              all source files of the simulation
+    |   |-- main.c        GLUT setup, callbacks, frame order
+    |   |-- camera.c/h    free-fly camera, orbit mode, input
+    |   |-- daynight.c/h  clock, sky, sun/moon lights, stars
+    |   |-- models.c/h    procedural models, display lists, vertex arrays, LOD
+    |   |-- scene.c/h     village layout, drawing, shadows, glow, frustum culling
+    |   |-- perf.c/h      optimization toggles, FPS counter, VSync
+    |   |-- hud.c/h       2D text overlay
+    |   |-- bench.c/h     automated benchmark
+    |   `-- common.h      shared types and constants
+    |-- docs/
+    |   `-- ARCHITECTURE.md   how each module works, with viva notes
+    `-- results/          benchmark CSV files
+README.md             this file
 ```
+
+`ARCHITECTURE.md` explains each module in plain language and is the best starting point for understanding or presenting the code.
 
 ## Tuning
 
